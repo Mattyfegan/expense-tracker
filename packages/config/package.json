@@ -15,7 +15,7 @@
 	},
 	"dependencies": {
 		"@usequark/quark-core": "^2.0.0",
-		"ioredis": "^6.0.0",
+		"ioredis": "^6.1.0",
 		"zod": "^4.6.5"
 	}
 }
